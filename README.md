@@ -1,16 +1,29 @@
-# React + Vite
+# 📡 API Hunter – React.js Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+API Hunter is a React.js web app that fetches and displays data from a public API.  
+It helps students learn API integration, React hooks, and dynamic UI rendering.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- API data fetching
+- Search functionality
+- Loading & error handling
+- Responsive UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-## React Compiler
+## 🌐 API Used
+Fake Store API  
+https://fakestoreapi.com/products
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ▶ How To Run
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Screenshots
+![alt text](image.png)
