@@ -26,4 +26,5 @@ npm run dev
 ```
 
 ## 📸 Screenshots
-![alt text](image.png)
+<img width="564" height="698" alt="image" src="https://github.com/user-attachments/assets/8c3866bf-eb3e-4c2c-a5bb-7916ed69c682" />
+
